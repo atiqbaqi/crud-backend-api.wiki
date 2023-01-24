@@ -23,7 +23,7 @@ Overall, my approach to designing a CRUD RESTful API would be to carefully consi
 6. Plan for security and authentication, such as using JSON Web Tokens (JWT) or OAuth2.
 7. Consider scalability and performance optimization techniques, such as using a load balancer and caching.
 
-### Low-level System Design
+### Low-Level System Design
 
 1. Set up the project structure and create the necessary files and folders for the routes, controllers, models, and services.
 2. Define the schema for the database models and create the necessary tables and indexes.

@@ -13,7 +13,7 @@ Finally, I would test the API thoroughly to ensure it meets all the requirements
 
 Overall, my approach to designing a CRUD RESTful API would be to carefully consider the requirements and objectives of the API, select appropriate technologies and design patterns, and implement best practices for performance, scalability, and security.
 
-[High-Level System Design](https://github.com/atiqbaqi/crud-backend-api/wiki#high-level-system-design)
+# High-Level System Design
 
 1. Identify the requirements and objectives of the API, including the types of data that will be used, the operations that need to be performed, and the expected number of concurrent users.
 2. Decide on the overall architecture of the system, such as whether to use a monolithic or microservices architecture.

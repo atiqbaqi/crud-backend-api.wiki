@@ -1,4 +1,4 @@
-### High level system design of a RESTful CRUD back-end api
+### High level system design of a RESTful CRUD back-end API
 
 ![crud-api](https://github.com/atiqbaqi/wiki-images/blob/main/crud-api.jpg)
 
@@ -14,12 +14,12 @@ This is a CRUD (Create, Read, Update, Delete) API made using Node.js, Express, M
 
 5. The API would have the following endpoints for CRUD operations:
 
-* POST /api/events for creating a new event
-* GET /api/events for reading list of all events with user specified page number and size
-* GET /api/events/:id for reading a specific event
-* PUT /api/event/:id for updating a specific event
-* DELETE /api/event/:id for deleting a specific event
-* POST /api/login for authenticate user and get JWT
+* POST `/api/events` for creating a new event
+* GET `/api/events?page[number]=1&amp;page[size]=5` for reading list of all events with user specified page number and size
+* GET `/api/events/:id` for reading a specific event
+* PUT `/api/event/:id` for updating a specific event
+* DELETE `/api/event/:id` for deleting a specific event
+* POST `/api/login` for authenticate user and get JWT
 
 6. The API would use middleware functions to handle authentication. For example, a middleware function would check for a valid JWT on every request before proceeding to the actual endpoint.
 

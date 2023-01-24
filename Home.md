@@ -11,4 +11,4 @@ To ensure good performance and scalability, I would also consider implementing c
 
 Finally, I would test the API thoroughly to ensure it meets all the requirements and is free of bugs. I would also monitor the performance of the API and make adjustments as necessary to ensure it continues to perform well under heavy loads.
 
-Overall, my approach to designing a CRUD RESTful API in Node.js and Express would be to carefully consider the requirements and objectives of the API, select appropriate technologies and design patterns, and implement best practices for performance, scalability, and security.
+Overall, my approach to designing a CRUD RESTful API would be to carefully consider the requirements and objectives of the API, select appropriate technologies and design patterns, and implement best practices for performance, scalability, and security.

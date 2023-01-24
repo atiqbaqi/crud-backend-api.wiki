@@ -1,5 +1,7 @@
 ### High level system design of a CRUD back-end api
 
+![crud-api](https://github.com/atiqbaqi/wiki-images/blob/main/crud-api.jpg)
+
 This is a CRUD (Create, Read, Update, Delete) API made using Node.js, Express, MySQL database and JWT authentication with the following system design:
 
 1. The client-side application, which could be a web or mobile application, would make HTTP requests to the API.

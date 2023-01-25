@@ -1,3 +1,19 @@
+#Technology stack details
+
+* Node.js: Node.js is a JavaScript runtime that allows developers to write server-side code using JavaScript. It is lightweight, fast, and efficient, making it a great choice for building high-performance web applications.
+
+* Express.js: Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. It is used to handle routing, middleware, and other backend logic.
+
+* MySQL: MySQL is a powerful and widely-used open-source relational database management system. It is used to store and manage data for the application.
+
+* JWT (JSON Web Token): JWT is a standard for creating secure, self-contained access tokens that can be easily passed between parties. It is used to handle authentication and authorization in the application.
+
+* Knex.js: Knex.js is a SQL query builder for Node.js. It is used to simplify database interactions and make it easier to write database-related code.
+
+* Docker: Docker is a platform for developing, shipping, and running applications in containers. It is used to package the application and its dependencies into a single container, making it easy to deploy and run the application in any environment.
+
+* Microservices: Microservices is an architectural style that structures an application as a collection of small, independently-deployable services. It allows developers to build, deploy and scale applications more quickly, easily, and reliably.
+
 ### High level system design steps of a RESTful CRUD back-end API using NodeJs and Express
 
 ![crud-api](https://github.com/atiqbaqi/wiki-images/blob/main/crud-api.jpg)

@@ -14,7 +14,9 @@
 
 * Microservices: Microservices is an architectural style that structures an application as a collection of small, independently-deployable services. It allows developers to build, deploy and scale applications more quickly, easily, and reliably.
 
-### High level system design steps of a RESTful CRUD back-end API using NodeJs and Express
+I chose these technologies because they are well-established and widely-used in the industry. Node.js, Express.js and Knex.js are a powerful combination for building high-performance web applications. MySQL is a well-known and widely-used database management system that is suitable for most use cases. JWT is a standard for authentication and authorization, allowing me to implement a secure authentication system in the application. Docker is a great tool for packaging and deploying the application in any environment, and Microservices architecture allows for more flexibility and scalability in the development and deployment process.
+
+## High level system design steps of a RESTful CRUD back-end API using NodeJs and Express
 
 ![crud-api](https://github.com/atiqbaqi/wiki-images/blob/main/crud-api.jpg)
 

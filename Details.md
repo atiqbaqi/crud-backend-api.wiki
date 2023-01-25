@@ -1,4 +1,4 @@
-#Technology stack details
+# Technology stack details
 
 * Node.js: Node.js is a JavaScript runtime that allows developers to write server-side code using JavaScript. It is lightweight, fast, and efficient, making it a great choice for building high-performance web applications.
 

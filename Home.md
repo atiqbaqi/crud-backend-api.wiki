@@ -32,4 +32,4 @@ Overall, my approach to designing a CRUD RESTful API would be to carefully consi
 5. Incorporate security and authentication mechanisms, such as JWT or OAuth2, and handle user sessions and token management.
 6. Optimize the performance of the system by caching data, adding a load balancer, and implementing other scalability techniques as needed.
 7. Test the API and make necessary adjustments based on the results.
-8. Use Docker to containerize the application and create separate containers for the front-end and back-end services.
+8. Use Docker to containerize the application and create separate containers for the different back-end services.

@@ -13,7 +13,7 @@ Finally, I would test the API thoroughly to ensure it meets all the requirements
 
 Overall, my approach to designing a CRUD RESTful API would be to carefully consider the requirements and objectives of the API, select appropriate technologies and design patterns, and implement best practices for performance, scalability, and security.
 
-### High-Level System Design
+### High-Level System Design approach
 
 1. Identify the requirements and objectives of the API, including the types of data that will be used, the operations that need to be performed, and the expected number of concurrent users.
 2. Decide on the overall architecture of the system, such as whether to use a monolithic or microservices architecture.
@@ -23,7 +23,7 @@ Overall, my approach to designing a CRUD RESTful API would be to carefully consi
 6. Plan for security and authentication, such as using JSON Web Tokens (JWT) or OAuth2.
 7. Consider scalability and performance optimization techniques, such as using a load balancer and caching.
 
-### Low-Level System Design
+### Low-Level System Design approach
 
 1. Set up the project structure and create the necessary files and folders for the routes, controllers, models, and services.
 2. Define the schema for the database models and create the necessary tables and indexes.

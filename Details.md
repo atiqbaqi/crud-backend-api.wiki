@@ -44,3 +44,18 @@ This is a CRUD (Create, Read, Update, Delete) API made using Node.js, Express, M
 7. To make the API more robust and scalable, it could be deployed on a cloud platform like AWS or Google Cloud, and use a load balancer to distribute the incoming requests to multiple instances of the API.
 
 8. To improve security, the API should use secure protocols such as HTTPS and use a firewall to block unauthorized access to the database.
+
+## Low-level system design:
+
+1. The client-side application would make HTTP requests to the API using a library such as Axios.
+2. The API, built using Node.js and Express, would use the Express Router to handle the incoming requests and route them to the appropriate endpoint.
+3. For authentication, the API would use the jsonwebtoken library to generate and validate JWTs. The client-side application would make a POST request to the /api/login endpoint with the user's credentials, and the API would return a JWT if the credentials are valid.
+4. The API would use the Knex.js library to connect to the MySQL database and execute the SQL queries for the CRUD operations. The database connection would be established using a connection pool to improve performance.
+5. The API would use middleware functions to handle authentication and input validation. For example, a middleware function would check for a valid JWT on every request before proceeding to the actual endpoint, and another middleware function would validate the input data before inserting it into the database.
+6. To improve security, the API would use the helmet library to set appropriate HTTP headers and the cors library to handle Cross-Origin Resource Sharing (CORS) requests.
+7. The API would be deployed on a cloud platform like AWS or Google Cloud and the use a load balancer to distribute the incoming requests to multiple instances of the API.
+8. To improve security, the API would use secure protocols such as HTTPS and use a firewall to block unauthorized access to the database.
+9. To make the API more robust and scalable, it would be designed as microservices and deployed on multiple instances.
+10. To ensure high availability and disaster recovery, the API would use a database replication mechanism and/or a load balancer with failover capability.
+
+To further improve the robustness and scalability of the API, we could containerize it using Docker. This would allow us to easily deploy the API on any environment, without worrying about dependencies and configuration. We can create a Dockerfile that contains the instructions to build a Docker image of our API. The Dockerfile would include instructions to install Node.js and the necessary dependencies, copy the source code of the API into the container, and set the command to start the API. Once we build the image, we can use the docker run command to start a container from the image. We can use the -p flag to map ports between the host and the container, so that the API listens on a specific port on the host. We can also use docker-compose to define our whole environment and services, like database, redis, etc. Additionally, we can use a Docker Volume to persist the data in the database container and make sure that it's not lost when the container is recreated. This can be done by specifying a volume in the docker run command or in the docker-compose.yml file. By containerizing our API using Docker, we can ensure that it runs consistently across different environments, and can easily be deployed and scaled in the future.

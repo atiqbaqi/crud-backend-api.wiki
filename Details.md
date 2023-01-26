@@ -16,7 +16,7 @@
 
 I chose these technologies because they are well-established and widely-used in the industry. Node.js, Express.js and Knex.js are a powerful combination for building high-performance web applications. MySQL is a well-known and widely-used database management system that is suitable for most use cases. JWT is a standard for authentication and authorization, allowing me to implement a secure authentication system in the application. Docker is a great tool for packaging and deploying the application in any environment, and Microservices architecture allows for more flexibility and scalability in the development and deployment process.
 
-## High level system design steps of a RESTful CRUD back-end API using NodeJs and Express
+## High level system design steps
 
 ![crud-api](https://github.com/atiqbaqi/wiki-images/blob/main/crud-api.jpg)
 
@@ -45,7 +45,7 @@ This is a CRUD (Create, Read, Update, Delete) API made using Node.js, Express, M
 
 8. To improve security, the API should use secure protocols such as HTTPS and use a firewall to block unauthorized access to the database.
 
-## Low-level system design:
+## Low-level system design steps:
 
 1. The client-side application would make HTTP requests to the API using a library such as Axios.
 2. The API, built using Node.js and Express, would use the Express Router to handle the incoming requests and route them to the appropriate endpoint.

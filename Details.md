@@ -18,7 +18,7 @@
 
 I chose these technologies because they are well-established and widely-used in the industry. Node.js, Express.js and Knex.js are a powerful combination for building high-performance web applications. MySQL is a well-known and widely-used database management system that is suitable for most use cases. JWT is a standard for authentication and authorization, allowing me to implement a secure authentication system in the application. Docker is a great tool for packaging and deploying the application in any environment, and Microservices architecture allows for more flexibility and scalability in the development and deployment process.
 
-## High level system design steps
+## High level system design steps:
 
 ![crud-api](https://github.com/atiqbaqi/wiki-images/blob/main/crud-api.jpg)
 
@@ -60,7 +60,7 @@ This is a CRUD (Create, Read, Update, Delete) API made using Node.js, Express, M
 9. To make the API more robust and scalable, it would be designed as microservices and deployed on multiple instances.
 10. To ensure high availability and disaster recovery, the API would use a database replication mechanism and/or a load balancer with failover capability.
 
-## Project deployment details with CI/CD
+## Project deployment with CI/CD:
 ![ci/cd](https://github.com/atiqbaqi/wiki-images/blob/main/ci_cd.png)
 
 * Version Control System – A code repository where code changes and updates are pushed from multiple developers. A CI/CD tool is usually triggered when developers push code changes to the version control system. Popular examples of version control systems are Git.

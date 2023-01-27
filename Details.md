@@ -33,7 +33,7 @@ This is a CRUD (Create, Read, Update, Delete) API made using Node.js, Express, M
 5. The API would have the following endpoints for CRUD operations:
 
 * POST `/api/events` for creating a new event
-* GET `/api/events?page[number]=1&amp;page[size]=5` for reading list of all events with user specified page number and size
+* GET `/api/events?page[number]=1&amp;page[size]=5` for reading list of events with user specified page number and size
 * GET `/api/events/:id` for reading a specific event
 * PUT `/api/event/:id` for updating a specific event
 * DELETE `/api/event/:id` for deleting a specific event
